@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+data/
+caches/
+caches_detic/
+runs/
+*.pkl.gz
+.venv/
