@@ -1,0 +1,42 @@
+
+==============================================================================================================
+../runs/diag_wf_pspnet.json   (6 sequences)
+==============================================================================================================
+PER-FRAME F (mean over sequences)   gain vs MLP
+  MLP              0.8057   +0.0000
+  oracle           0.8831   +0.0774
+  MLP+C1           0.8429   +0.0372
+  MLP+C2           0.8238   +0.0181
+  MLP+C3           0.8997   +0.0940
+  MLP+C3w          0.9182   +0.1126
+  MLP+C4           0.8116   +0.0059
+  MLP+C5           0.9079   +0.1022
+  MLP+ABG          0.9381   +0.1325
+  MLP+C6           0.8062   +0.0005
+  MLP+AFG          0.8083   +0.0026
+  oracle+C5        0.9702   +0.1646
+  oracle+ABG       0.9973   +0.1916
+  oracle+ABG+AFG   1.0000   +0.1943
+
+per sequence:        MLP     oracle     MLP+C5    MLP+ABG     MLP+C3     MLP+C2
+  Bootstrap              0.6850     0.8247     0.8877     0.8978     0.8877     0.7538
+  Camouflage             0.9596     0.9913     0.9623     0.9623     0.9623     0.9596
+  ForegroundAperture     0.9654     0.9931     0.9675     0.9675     0.9675     0.9658
+  LightSwitch            0.8152     0.9542     0.8680     0.8700     0.8660     0.8167
+  TimeOfDay              0.4306     0.5435     0.7763     0.9457     0.7290     0.4672
+  WavingTrees            0.9781     0.9917     0.9854     0.9854     0.9854     0.9796
+
+PIXEL COMPOSITION (valid pixels, working resolution, pooled):  agreed-bg 72.205%  agreed-fg 15.637%  disputed 12.158%
+  GT-fg share of pixels 24.844%;  agreed MISSES = 1.863% of pixels = 7.5% of GT foreground
+  agreed FALSE ALARMS = 0.187% of pixels = 0.9% of the arbiter output
+
+CANDIDATE SETS        size(%px)  share of ABG/AFG  GT-fg rate in set  coverage of agreed misses (C6/AFG: agreed FA)   AUC: cpb_score  guid_prob  -dist   n
+  C1             10.346%            14.3%              0.040                           22.0%          0.532      0.876   0.894  1763
+  C2              0.557%             0.8%              0.480                           14.4%          0.585      0.671   0.571  640
+  C3             12.062%            16.7%              0.116                           75.1%          0.519      0.743   0.689  1800
+  C3w            19.181%            26.6%              0.084                           87.0%          0.580      0.743   0.748  1800
+  C4              0.115%             0.2%              0.682                            4.2%          0.498      0.550   0.523  132
+  C5             19.515%            27.0%              0.076                           79.7%          0.401      0.777   0.759  1800
+  ABG            72.205%           100.0%              0.026                          100.0%          0.516      0.807   0.882  1800
+  C6    (FA)      0.096%             0.6%              0.730                           14.0%          0.494      0.735   0.500  111
+  AFG   (FA)     15.637%           100.0%              0.988                          100.0%          0.606      0.916   0.500  1667

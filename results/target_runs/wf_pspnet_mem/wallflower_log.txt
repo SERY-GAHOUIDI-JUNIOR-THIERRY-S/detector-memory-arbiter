@@ -1,0 +1,64 @@
+
+### 2026-12-03 05:32:22 WALLFLOWER external test  model=mlp_pspnet_mem_final.npz (28 features, threshold 0.65)  frozen CPB (official Train window) + frozen PSPNet cache + frozen arbiter
+  memory Bootstrap: 50 frames (0..200) from caches/guidance_pspnet/wallflower/Bootstrap.npz
+  Bootstrap          models 1, switches 0, disputes 1703, F MLP 0.6875  (36s)
+  memory Camouflage: 50 frames (0..199) from caches/guidance_pspnet/wallflower/Camouflage.npz
+  Camouflage         models 1, switches 0, disputes 3196, F MLP 0.9226  (24s)
+  memory ForegroundAperture: 50 frames (260..459) from caches/guidance_pspnet/wallflower/ForegroundAperture.npz
+  ForegroundAperture models 1, switches 0, disputes 2389, F MLP 0.9223  (24s)
+  memory LightSwitch: 50 frames (1640..1839) from caches/guidance_pspnet/wallflower/LightSwitch.npz
+  LightSwitch        models 2, switches 1, disputes 2170, F MLP 0.8017  (52s)
+  memory TimeOfDay: 50 frames (0..199) from caches/guidance_pspnet/wallflower/TimeOfDay.npz
+  TimeOfDay          models 1, switches 0, disputes 1736, F MLP 0.4867  (27s)
+  memory WavingTrees: 50 frames (0..199) from caches/guidance_pspnet/wallflower/WavingTrees.npz
+  WavingTrees        models 1, switches 0, disputes 2812, F MLP 0.9819  (23s)
+  memory MovedObject: 50 frames (400..599) from caches/guidance_pspnet/wallflower/MovedObject.npz
+  MovedObject        models 1, switches 0, disputes 1536, spec MLP 0.9942  (32s)
+
+======================================================================================================================
+  WALLFLOWER: F on the evaluated frame (6 sequences); MovedObject = specificity
+======================================================================================================================
+  system                          Bootstrap Camouflage Foreground LightSwitc  TimeOfDay WavingTree   MEAN F  MovedObj  wins
+  CPB                                0.4510     0.7448     0.7397     0.8406     0.3084     0.6808   0.6276    0.9200      
+  guidance                           0.7109     0.9774     0.9583     0.6714     0.2333     0.9774   0.7548    1.0000      
+  stage1                             0.4816     0.8532     0.7653     0.8369     0.3093     0.7012   0.6579    0.9200      
+  framework                          0.7212     0.9184     0.9280     0.8353     0.3217     0.9734   0.7830    0.9206      
+  framework_blk                      0.6749     0.9781     0.9597     0.6743     0.2336     0.9773   0.7496    0.9955      
+  MLP                                0.6875     0.9226     0.9223     0.8017     0.4867     0.9819   0.8004    0.9942     2
+  oracle                             0.8247     0.9913     0.9931     0.9542     0.5435     0.9917   0.8831    1.0000      
+  ------------------------------------------------------------------------------------------------------------------
+  as reported (other implementations / guidance; for reference only):
+  CPB                                0.6518     0.6112     0.5900     0.7157     0.7564     0.7033   0.6714    0.8922
+  CPB+DeepLabV3+ (PR 2021)           0.5927     0.9867     0.9237     0.6886     0.2604     0.8682   0.7201    0.9838
+  DeepLabV3+ (PR 2021)               0.8327     0.9941     0.9884     0.7375     0.1909     0.9850   0.7881    1.0000
+  CPB+PSPNet (PR 2021)               0.5341     0.9849     0.9204     0.7048     0.8147     0.8696   0.8047    0.9836
+  CPB+STAM (ICPR 2020)               0.7560     0.6884     0.9402     0.9097     0.7949     0.6665   0.7926    0.9977
+  "wins" = sequences where the MLP is >= the best fixed system (CPB, guidance, stage 1, both frameworks)
+
+  P / R on the evaluated frame:
+  CPB               Bootstra P 0.85 R 0.31  Camoufla P 0.68 R 0.83  Foregrou P 0.85 R 0.66  LightSwi P 0.79 R 0.90  TimeOfDa P 0.27 R 0.36  WavingTr P 0.97 R 0.52
+  guidance          Bootstra P 0.87 R 0.60  Camoufla P 0.97 R 0.98  Foregrou P 0.93 R 0.99  LightSwi P 0.96 R 0.52  TimeOfDa P 0.99 R 0.13  WavingTr P 0.99 R 0.97
+  framework         Bootstra P 0.90 R 0.60  Camoufla P 0.85 R 0.99  Foregrou P 0.87 R 0.99  LightSwi P 0.77 R 0.91  TimeOfDa P 0.28 R 0.37  WavingTr P 0.97 R 0.97
+  MLP               Bootstra P 0.98 R 0.53  Camoufla P 0.98 R 0.87  Foregrou P 0.95 R 0.90  LightSwi P 0.98 R 0.68  TimeOfDa P 0.98 R 0.32  WavingTr P 0.98 R 0.98
+  oracle            Bootstra P 1.00 R 0.70  Camoufla P 0.99 R 0.99  Foregrou P 0.99 R 1.00  LightSwi P 0.99 R 0.92  TimeOfDa P 1.00 R 0.37  WavingTr P 1.00 R 0.99
+
+  ARBITER BEHAVIOUR on disputed pixels of the evaluated frame
+  sequence            disputes GT-fg share sided w/ guid  acc MLP  acc CPB  acc guid      A fp/fn      B fp/fn  errors near thr  frame CPB frac   luma
+  Bootstrap               1703        0.77          0.57    0.701    0.308     0.692     17/138        9/345               0.30           0.057    100
+  Camouflage              3196        0.47          0.57    0.582    0.091     0.909     12/105       25/1195              0.13           0.553     84
+  ForegroundAperture      2389        0.65          0.72    0.715    0.150     0.850     29/11       169/472               0.47           0.208     97
+  LightSwitch             2170        0.60          0.73    0.638    0.610     0.390     24/755        6/1                 0.19           0.194    124
+  TimeOfDay               1736        0.21          0.82    0.954    0.200     0.800      7/53         0/19                0.38           0.098     61
+  WavingTrees             2812        0.95          0.96    0.959    0.059     0.941     24/23        65/4                 0.16           0.172    118
+  MovedObject             1536        0.00          0.93    0.927    0.000     1.000    112/0          0/0                 0.93           0.080    102
+
+  EXACT BREAKDOWN (F gained by fixing one kind of MLP error; decisions and scoring at the same resolution)
+                                            Bootstrap Camouflage Foreground LightSwitc  TimeOfDay WavingTree
+  fix A false alarms                          +0.0027    +0.0006    +0.0028    +0.0036    +0.0018    +0.0020
+  fix A misses                                +0.0409    +0.0057    +0.0012    +0.1477    +0.0408    +0.0020
+  fix B false alarms                          +0.0014    +0.0012    +0.0165    +0.0009    +0.0000    +0.0055
+  fix B misses                                +0.0976    +0.0619    +0.0503    +0.0002    +0.0149    +0.0003
+  agreement false alarms (beyond oracle)      +0.0012    +0.0062    +0.0048    +0.0027    +0.0003    +0.0011
+  agreement misses (beyond oracle)            +0.1741    +0.0026    +0.0020    +0.0431    +0.4561    +0.0072
+
+  -> ../runs_v2/wf_pspnet_mem/wallflower_results.json, wallflower_log.txt

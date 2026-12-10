@@ -1,0 +1,149 @@
+
+### 2026-12-03 04:04:28 LIMU external test  model=mlp_detic_final.npz (25 features, threshold 0.9)  frozen CPB + frozen Detic cache + frozen arbiter
+  memory CameraParameter: 50 frames (0..399) from ../caches_detic/limu_memory/CameraParameter.npz
+  k-means on 0-399: 66 frames in other cluster, 97% pixels differ -> 2nd state
+  CameraParameter: 301 GT frames (155 with foreground), models 2, switches 0, 1089s
+  memory Intersection: 50 frames (0..399) from ../caches_detic/limu_memory/Intersection.npz
+  k-means on 0-399: 9 frames in other cluster, 1% pixels differ -> single model
+  Intersection: 300 GT frames (296 with foreground), models 1, switches 0, 223s
+  memory LightSwitch: 50 frames (0..399) from ../caches_detic/limu_memory/LightSwitch.npz
+  k-means on 0-399: 136 frames in other cluster, 75% pixels differ -> 2nd state
+  LightSwitch: 154 GT frames (22 with foreground), models 2, switches 0, 552s
+
+  PER-FRAME F (main metric, Zhou thesis)
+  system            CameraParamete    Intersection     LightSwitch     MEAN
+  CPB                       0.6742          0.6877          0.5795   0.6471
+  guidance                  0.7356          0.5833          0.6147   0.6445
+  stage1                    0.7178          0.6935          0.5831   0.6648
+  framework                 0.7767          0.6483          0.5482   0.6577
+  framework_blk             0.7439          0.5772          0.6119   0.6443
+  MLP                       0.8479          0.7330          0.7453   0.7754
+  oracle                    0.9352          0.8228          0.8912   0.8831
+  paper CPB                 0.6545          0.6778          0.6633   0.6652
+  paper CPB+DeepLabV3+          0.8419          0.7707          0.7688   0.7938
+  paper DeepLabV3+          0.6965          0.5624          0.2555   0.5048
+
+  POOLED F (supplementary)
+  system            CameraParamete    Intersection     LightSwitch     MEAN
+  CPB                       0.7121          0.7618          0.0615   0.5118
+  guidance                  0.7078          0.6334          0.2812   0.5408
+  stage1                    0.7581          0.7695          0.0627   0.5301
+  framework                 0.8018          0.6963          0.0693   0.5225
+  framework_blk             0.7433          0.6254          0.2867   0.5518
+  MLP                       0.8864          0.8306          0.1294   0.6154
+  oracle                    0.9574          0.8995          0.7553   0.8707
+
+  per-frame F with precision also on empty-GT frames
+  system            CameraParamete    Intersection     LightSwitch     MEAN
+  CPB                       0.5834          0.6877          0.1644   0.4785
+  guidance                  0.4745          0.5799          0.1332   0.3958
+  stage1                    0.6110          0.6935          0.1639   0.4895
+  framework                 0.5437          0.6461          0.1120   0.4340
+  framework_blk             0.4854          0.5739          0.1336   0.3976
+  MLP                       0.8453          0.7330          0.2982   0.6255
+  oracle                    0.9322          0.8228          0.4641   0.7397
+
+  FALSE-POSITIVE RATE on empty-GT frames (lower = better)
+  system            CameraParamete    Intersection     LightSwitch     MEAN
+  CPB                       0.0012          0.0000          0.1307   0.0440
+  guidance                  0.0228          0.0113          0.0271   0.0204
+  stage1                    0.0018          0.0000          0.1312   0.0443
+  framework                 0.0079          0.0049          0.1430   0.0519
+  framework_blk             0.0161          0.0113          0.0257   0.0177
+  MLP                       0.0000          0.0000          0.0654   0.0218
+  oracle                    0.0000          0.0000          0.0029   0.0010
+
+  P and R behind the per-frame F (mean over frames with foreground):
+  CPB                P 0.884 R 0.545   P 0.934 R 0.544   P 0.475 R 0.744
+  guidance           P 0.634 R 0.877   P 0.547 R 0.625   P 0.510 R 0.774
+  framework          P 0.737 R 0.821   P 0.667 R 0.631   P 0.394 R 0.902
+  MLP                P 0.964 R 0.757   P 0.958 R 0.593   P 0.667 R 0.845
+  oracle             P 0.976 R 0.897   P 0.954 R 0.723   P 0.880 R 0.902
+
+  ARBITER BEHAVIOUR on disputed pixels (mean over GT frames)
+  sequence          disputes/frame  sided w/ guidance  acc MLP  acc CPB  acc guid
+  CameraParameter              699               0.22    0.912    0.740     0.260
+  Intersection                 253               0.39    0.784    0.685     0.315
+  LightSwitch                 3096               0.30    0.861    0.581     0.419
+
+  FEATURE SHIFT vs the CDnet training data (mean on LIMU disputes, in training standard deviations)
+  feature           CameraParamete    Intersection     LightSwitch
+  cpb_says_fg                -0.73           -0.52           -0.13
+  cpb_score                  -0.72           -0.35           -0.23
+  supp_norm                   0.27            0.33            0.31
+  chan_votes                 -0.70           -0.44           -0.03
+  resid_z                    -0.65           -0.34           -0.05
+  rpb                        -0.53           -0.50            0.05
+  spb                        -1.00           -0.75            0.67
+  spq                         0.92            0.50            0.64
+  guid_prob                   0.64            0.28           -0.05
+  guid_prob_loc               0.58            0.17           -0.12
+  guid_bdist                  0.50            0.30           -0.16
+  guid_blob                   0.51            0.14           -0.07
+  cpb_occ                    -0.71           -0.48           -0.15
+  guid_occ                    0.63            0.39            0.03
+  disagree_occ                0.12           -0.48            0.30
+  cpb_blob                   -0.71           -0.61            0.05
+  frame_cpb_frac             -0.60           -0.80            0.87
+  frame_guid_frac            -0.31           -0.58           -0.48
+  frame_dis_frac             -0.49           -0.72            0.76
+  frame_iou                  -0.28            0.17           -0.90
+  frame_luma                 -1.36            0.91           -0.26  <-- shifted
+  frame_dluma                -0.28           -0.41           -0.14
+  motion                     -0.21           -0.19           -0.35
+  cpb_prev_occ               -0.66           -0.36           -0.04
+  guid_prev                   0.45            0.10           -0.02
+
+  LIGHTSWITCH by lighting state (frame brightness threshold 89): dark frames 12, bright 142
+  system            dark: perframe F      P      R  FPR empty |  bright: perframe F      P      R  FPR empty
+  CPB                         0.0967  0.051  0.864     0.4647 |              0.6199  0.541  0.725     0.1063
+  guidance                    0.4654  0.378  0.606     0.0278 |              0.6382  0.531  0.800     0.0270
+  stage1                      0.0958  0.051  0.883     0.4675 |              0.6248  0.538  0.745     0.1066
+  framework                   0.1046  0.055  0.962     0.4746 |              0.5958  0.447  0.893     0.1187
+  framework_blk               0.4703  0.386  0.602     0.0263 |              0.6341  0.533  0.783     0.0256
+  MLP                         0.1339  0.072  0.972     0.3405 |              0.7914  0.760  0.825     0.0453
+  oracle                      0.6923  0.555  0.921     0.0099 |              0.9153  0.932  0.899     0.0024
+  arbiter on LightSwitch disputes: sided with guidance 0.35 (dark) / 0.30 (bright)
+
+====================================================================================================
+  ERROR BREAKDOWN of the MLP arbiter (per-frame F gained if the errors of one kind were removed)
+====================================================================================================
+  regions: agree = CPB and guidance agree (no arbiter can change it) | A = CPB fg / guidance bg | B = CPB bg / guidance fg
+  counterfactual                                CameraParamete    Intersection     LightSwitch     MEAN
+  MLP as is                                             0.8479          0.7330          0.7453   0.7754
+  fix A (CPB-fg disputes) false alarms                  0.8425          0.7229          0.8370   0.8008   (gain -0.005, -0.010, +0.092)
+  fix A misses (CPB right, MLP said bg)                 0.8644          0.7917          0.7637   0.8066   (gain +0.016, +0.059, +0.018)
+  fix B (guidance-fg disputes) false alarms             0.8475          0.7312          0.7514   0.7767   (gain -0.000, -0.002, +0.006)
+  fix B misses (guidance right, MLP said bg)            0.9183          0.7722          0.7531   0.8146   (gain +0.070, +0.039, +0.008)
+  fix all disputes (= oracle)                           0.9352          0.8228          0.8912   0.8831   (gain +0.087, +0.090, +0.146)
+  oracle + agreement false alarms fixed                 0.9352          0.8228          0.8912   0.8831   (gain +0.087, +0.090, +0.146)
+  oracle + agreement misses fixed                       0.9352          0.8228          0.8912   0.8831   (gain +0.087, +0.090, +0.146)
+  resolution ceiling (GT at 160x120, upsampled)          0.9746          0.9191          0.9664   0.9534
+
+  MLP errors on disputed pixels (working resolution)
+  sequence         error rate  near thr (+-0.15)  confident (p<.1/>.9)  errors on A (CPB fg)  on B (guid fg)  in GT boundary band
+  CameraParameter       0.133               0.38                  0.12                  0.13            0.87                 0.33
+  Intersection          0.150               0.41                  0.13                  0.53            0.47                 0.75
+  LightSwitch           0.437               1.00                  1.00                  0.96            0.04                 0.01
+
+  Mean feature value on MLP errors vs correct decisions (disputed pixels; raw units)
+  feature          CameraPara err CameraPara ok Intersecti err Intersecti ok LightSwitc err LightSwitc ok
+  cpb_says_fg               0.203         0.097          0.505         0.139          0.820         0.398
+  cpb_score                 0.283         0.130          0.512         0.242          0.774         0.301
+  resid_z                   1.016         0.430          1.628         0.847          3.486         1.240
+  guid_prob                 0.704         0.649          0.388         0.553          0.259         0.388
+  guid_bdist                0.041         0.074         -0.236         0.020         -0.679        -0.281
+  cpb_occ                   0.254         0.112          0.360         0.191          0.790         0.309
+  disagree_occ              0.459         0.643          0.235         0.517          0.716         0.671
+  frame_cpb_frac            0.049         0.026          0.010         0.010          0.275         0.141
+  frame_guid_frac           0.087         0.055          0.020         0.020          0.036         0.032
+  frame_dis_frac            0.048         0.036          0.014         0.014          0.282         0.158
+  frame_luma                0.349         0.307          0.568         0.568          0.415         0.436
+  motion                    0.053         0.018          0.029         0.020          0.034         0.010
+
+  Frames that cost the MLP the most per-frame F (largest F gap to the oracle, frames with foreground)
+  CameraParameter: frame 1775 F 0.00->0.90 (luma 26, 784 disputes); frame 1595 F 0.25->0.93 (luma 112, 457 disputes); frame 1190 F 0.27->0.95 (luma 111, 754 disputes); frame 1370 F 0.36->0.92 (luma 110, 807 disputes); frame 2480 F 0.00->0.44 (luma 25, 371 disputes)
+  Intersection: frame 620 F 0.00->0.82 (luma 146, 285 disputes); frame 650 F 0.02->0.79 (luma 145, 153 disputes); frame 3305 F 0.00->0.54 (luma 145, 167 disputes); frame 3260 F 0.00->0.52 (luma 145, 3 disputes); frame 3575 F 0.05->0.57 (luma 145, 15 disputes)
+  LightSwitch: frame 695 F 0.16->0.86 (luma 88, 11538 disputes); frame 860 F 0.15->0.82 (luma 94, 11343 disputes); frame 680 F 0.22->0.83 (luma 88, 10680 disputes); frame 845 F 0.23->0.84 (luma 91, 10962 disputes); frame 890 F 0.30->0.90 (luma 94, 10306 disputes)
+
+  -> ../runs_v2/limu_detic/limu_results.json, limu_<seq>_perframe.csv, limu_log.txt

@@ -1,0 +1,75 @@
+
+### 2026-12-03 05:41:52 TRAIN  features=ALL,-A (28): cpb_says_fg, cpb_score, supp_norm, chan_votes, resid_z, rpb, spb, spq, guid_prob, guid_prob_loc, guid_bdist, guid_blob, cpb_occ, guid_occ, disagree_occ, cpb_blob, frame_cpb_frac, frame_guid_frac, frame_dis_frac, frame_iou, frame_luma, frame_dluma, motion, cpb_prev_occ, guid_prev, mem_prob, mem_freq, mem_dprob
+    hidden=64,64  lr=0.002  batch=4096  wd=1e-05  epochs<=30  patience=4  seeds=3  cap/video=40000
+SPLIT  train 39 videos | val 10 videos: badWeather__skating, baseline__office, cameraJitter__sidewalk, dynamicBackground__boats, intermittentObjectMotion__winterDriveway, lowFramerate__tramCrossroad_1fps, nightVideos__winterStreet, shadow__cubicle, thermal__park, turbulence__turbulence3
+  training rows 1,143,241 (28.0% GT-fg) | validation rows 1,179,997 (8.7% GT-fg)
+  system (validation videos)     F official F per-frame  bal-acc on disputes
+  CPB stage 1 (always CPB)           0.6228      0.6623                0.597
+  guidance (always guidance)         0.5425      0.5748                0.403
+  framework (paper stage 2)          0.6190      0.6434                0.515
+  framework (block-repl.)            0.5381      0.5703                0.413
+  oracle (perfect arbiter)           0.8933      0.8971                1.000
+
+  --- seed 0 ---
+    ep  1  train loss 0.3241 | val loss 0.3713  bal-acc 0.828  AUC 0.927  F(official) 0.7571  F(per-frame) 0.7821  (3.4s)
+    ep  2  train loss 0.2154 | val loss 0.3953  bal-acc 0.858  AUC 0.933  F(official) 0.7542  F(per-frame) 0.7850  (3.3s)
+    ep  3  train loss 0.1903 | val loss 0.3919  bal-acc 0.856  AUC 0.938  F(official) 0.7681  F(per-frame) 0.8020  (3.6s)
+    ep  4  train loss 0.1770 | val loss 0.4337  bal-acc 0.878  AUC 0.942  F(official) 0.7699  F(per-frame) 0.7914  (3.1s)
+    ep  5  train loss 0.1682 | val loss 0.4267  bal-acc 0.866  AUC 0.942  F(official) 0.7763  F(per-frame) 0.8036  (3.3s)
+  seed 0: best epoch 1  F(official) 0.7571  per-frame 0.7821  bal-acc 0.828  AUC 0.927
+
+  --- seed 1 ---
+    ep  1  train loss 0.3107 | val loss 0.3709  bal-acc 0.847  AUC 0.934  F(official) 0.7641  F(per-frame) 0.7867  (3.7s)
+    ep  2  train loss 0.2166 | val loss 0.3639  bal-acc 0.846  AUC 0.938  F(official) 0.7669  F(per-frame) 0.7997  (3.2s)
+    ep  3  train loss 0.1907 | val loss 0.3697  bal-acc 0.855  AUC 0.948  F(official) 0.7787  F(per-frame) 0.8064  (4.4s)
+    ep  4  train loss 0.1768 | val loss 0.4010  bal-acc 0.870  AUC 0.951  F(official) 0.7793  F(per-frame) 0.8047  (4.1s)
+    ep  5  train loss 0.1670 | val loss 0.3884  bal-acc 0.838  AUC 0.951  F(official) 0.7759  F(per-frame) 0.8088  (3.2s)
+    ep  6  train loss 0.1604 | val loss 0.3977  bal-acc 0.854  AUC 0.958  F(official) 0.7879  F(per-frame) 0.8160  (3.4s)
+  seed 1: best epoch 2  F(official) 0.7669  per-frame 0.7997  bal-acc 0.846  AUC 0.938
+
+  --- seed 2 ---
+    ep  1  train loss 0.3077 | val loss 0.3820  bal-acc 0.830  AUC 0.915  F(official) 0.7434  F(per-frame) 0.7642  (3.3s)
+    ep  2  train loss 0.2123 | val loss 0.4006  bal-acc 0.791  AUC 0.884  F(official) 0.7287  F(per-frame) 0.7548  (4.3s)
+    ep  3  train loss 0.1888 | val loss 0.3964  bal-acc 0.815  AUC 0.905  F(official) 0.7355  F(per-frame) 0.7667  (3.7s)
+    ep  4  train loss 0.1760 | val loss 0.4004  bal-acc 0.829  AUC 0.916  F(official) 0.7350  F(per-frame) 0.7731  (3.2s)
+    ep  5  train loss 0.1667 | val loss 0.3718  bal-acc 0.838  AUC 0.928  F(official) 0.7515  F(per-frame) 0.7856  (3.4s)
+    ep  6  train loss 0.1610 | val loss 0.3883  bal-acc 0.852  AUC 0.934  F(official) 0.7566  F(per-frame) 0.7853  (3.3s)
+    ep  7  train loss 0.1557 | val loss 0.3717  bal-acc 0.864  AUC 0.943  F(official) 0.7700  F(per-frame) 0.7947  (3.4s)
+    ep  8  train loss 0.1518 | val loss 0.3764  bal-acc 0.878  AUC 0.950  F(official) 0.7730  F(per-frame) 0.8015  (3.7s)
+    ep  9  train loss 0.1478 | val loss 0.3645  bal-acc 0.861  AUC 0.951  F(official) 0.7803  F(per-frame) 0.8031  (3.4s)
+    ep 10  train loss 0.1454 | val loss 0.3899  bal-acc 0.872  AUC 0.950  F(official) 0.7760  F(per-frame) 0.8004  (3.4s)
+    ep 11  train loss 0.1424 | val loss 0.3781  bal-acc 0.860  AUC 0.955  F(official) 0.7838  F(per-frame) 0.8056  (3.2s)
+    ep 12  train loss 0.1407 | val loss 0.4012  bal-acc 0.855  AUC 0.948  F(official) 0.7754  F(per-frame) 0.7987  (3.7s)
+    ep 13  train loss 0.1387 | val loss 0.3786  bal-acc 0.865  AUC 0.960  F(official) 0.7872  F(per-frame) 0.8046  (3.6s)
+  seed 2: best epoch 9  F(official) 0.7803  per-frame 0.8031  bal-acc 0.861  AUC 0.951
+
+========================================================================================================
+  VALIDATION (10 videos, one per category)   threshold chosen on validation: 0.600 (0.5 also shown)
+========================================================================================================
+  system (validation videos)     F official F per-frame  bal-acc on disputes
+  CPB stage 1 (always CPB)           0.6228      0.6623                0.597
+  guidance (always guidance)         0.5425      0.5748                0.403
+  framework (paper stage 2)          0.6190      0.6434                0.515
+  framework (block-repl.)            0.5381      0.5703                0.413
+  oracle (perfect arbiter)           0.8933      0.8971                1.000
+  MLP arbiter, thr 0.5               0.7681      0.7949   (+-0.0095 over 3 seeds)
+  MLP arbiter, thr 0.600             0.7700      0.7950   (+-0.0083)
+  gain vs framework +0.1510 | vs guidance +0.2274 | vs CPB +0.1472 | oracle gap left 0.1233
+
+  per validation video (official F; MLP = seed mean at thr 0.600):
+  video                                         CPB   guid  frmwk    blk    MLP oracle  disputes
+  badWeather__skating                         0.867  0.609  0.697  0.627  0.916  0.963     76822
+  baseline__office                            0.822  0.824  0.745  0.841  0.881  0.958    126967
+  cameraJitter__sidewalk                      0.689  0.693  0.738  0.686  0.781  0.931     19581
+  dynamicBackground__boats                    0.779  0.952  0.941  0.952  0.971  0.995      4296
+  intermittentObjectMotion__winterDriveway    0.150  0.079  0.071  0.080  0.538  0.907    473895
+  lowFramerate__tramCrossroad_1fps            0.872  0.638  0.889  0.649  0.918  0.949      5398
+  nightVideos__winterStreet                   0.428  0.108  0.434  0.114  0.393  0.705     34827
+  shadow__cubicle                             0.214  0.984  0.221  0.865  0.944  0.996    390416
+  thermal__park                               0.686  0.306  0.708  0.322  0.617  0.761     33930
+  turbulence__turbulence3                     0.719  0.231  0.746  0.244  0.740  0.769     13865
+
+  model (train videos only, best seed) -> ..\arbiter_runs_v2_deeplab\models\mlp_deeplab_mem.npz
+
+  REFIT on train + validation videos, 2 epochs (median best epoch), threshold 0.600 kept
+  final model for the external datasets -> ..\arbiter_runs_v2_deeplab\models\mlp_deeplab_mem_final.npz

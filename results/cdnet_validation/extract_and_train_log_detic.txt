@@ -1,0 +1,338 @@
+### 2026-12-03 03:03:52 EXTRACT v2 49 videos  features=31 (v1 + ['mem_prob', 'mem_freq', 'mem_dprob'])  cache=<work>\caches_v2\cdnet_detic (sparse)  memory=<work>\caches_v2\cdnet_detic_memory
+[1/49] badWeather__blizzard  720x480 -> 168x112  ROI 900-7000  guided ROI frames 3051  sampled 150  CPB models 1  memory frames 50  guidance sparse
+  disputed px 4367 (58/frame, 70% GT-fg)  agreement check OK  0.5 min
+  F (official, working size): cpb 0.882  guidance 0.938  framework 0.935  framework_blk 0.934  oracle 0.983
+  == 1/49 videos, elapsed 0.5 min ==
+[2/49] badWeather__skating  540x360 -> 168x112  ROI 800-3900  guided ROI frames 1551  sampled 150  CPB models 1  memory frames 50  guidance sparse
+  disputed px 78129 (1042/frame, 13% GT-fg)  agreement check OK  0.1 min
+  F (official, working size): cpb 0.868  guidance 0.681  framework 0.709  framework_blk 0.715  oracle 0.988
+  == 2/49 videos, elapsed 0.7 min ==
+[3/49] badWeather__snowFall  720x480 -> 168x112  ROI 800-6500  guided ROI frames 2851  sampled 150  CPB models 1  memory frames 50  guidance sparse
+  disputed px 24132 (322/frame, 6% GT-fg)  agreement check OK  0.1 min
+  F (official, working size): cpb 0.507  guidance 0.974  framework 0.541  framework_blk 0.932  oracle 0.987
+  == 3/49 videos, elapsed 0.8 min ==
+[4/49] badWeather__wetSnow  720x540 -> 160x120  ROI 500-3500  guided ROI frames 1501  sampled 150  CPB models 1  memory frames 50  guidance sparse
+  disputed px 9879 (132/frame, 72% GT-fg)  agreement check OK  0.2 min
+  F (official, working size): cpb 0.568  guidance 0.827  framework 0.747  framework_blk 0.825  oracle 0.909
+  == 4/49 videos, elapsed 1.0 min ==
+[5/49] baseline__PETS2006  720x576 -> 152x120  ROI 300-1200  guided ROI frames 451  sampled 150  CPB models 1  memory frames 50  guidance sparse
+  disputed px 14798 (99/frame, 54% GT-fg)  agreement check OK  0.3 min
+  F (official, working size): cpb 0.803  guidance 0.967  framework 0.901  framework_blk 0.965  oracle 0.992
+  == 5/49 videos, elapsed 1.2 min ==
+[6/49] baseline__highway  320x240 -> 160x120  ROI 470-1700  guided ROI frames 616  sampled 150  CPB models 1  memory frames 50  guidance sparse
+  disputed px 19219 (128/frame, 37% GT-fg)  agreement check OK  0.3 min
+  F (official, working size): cpb 0.957  guidance 0.982  framework 0.961  framework_blk 0.981  oracle 0.998
+  == 6/49 videos, elapsed 1.5 min ==
+[7/49] baseline__office  360x240 -> 168x112  ROI 570-2050  guided ROI frames 741  sampled 150  CPB models 1  memory frames 50  guidance sparse
+  disputed px 109984 (733/frame, 6% GT-fg)  agreement check OK  0.2 min
+  F (official, working size): cpb 0.838  guidance 0.897  framework 0.794  framework_blk 0.911  oracle 0.993
+  == 7/49 videos, elapsed 1.8 min ==
+[8/49] baseline__pedestrians  360x240 -> 168x112  ROI 300-1099  guided ROI frames 400  sampled 150  CPB models 1  memory frames 50  guidance sparse
+  disputed px 75823 (505/frame, 1% GT-fg)  agreement check OK  0.2 min
+  F (official, working size): cpb 0.894  guidance 0.428  framework 0.601  framework_blk 0.493  oracle 0.990
+  == 8/49 videos, elapsed 2.0 min ==
+[9/49] cameraJitter__badminton  720x480 -> 168x112  ROI 800-1150  guided ROI frames 176  sampled 150  CPB models 1  memory frames 50  guidance sparse
+  disputed px 25743 (172/frame, 41% GT-fg)  agreement check OK  0.2 min
+  F (official, working size): cpb 0.880  guidance 0.953  framework 0.902  framework_blk 0.953  oracle 0.983
+  == 9/49 videos, elapsed 2.2 min ==
+[10/49] cameraJitter__boulevard  352x240 -> 168x112  ROI 790-2500  guided ROI frames 856  sampled 150  CPB models 1  memory frames 50  guidance sparse
+  disputed px 39098 (261/frame, 51% GT-fg)  agreement check OK  0.2 min
+  F (official, working size): cpb 0.854  guidance 0.943  framework 0.900  framework_blk 0.941  oracle 0.990
+  == 10/49 videos, elapsed 2.5 min ==
+[11/49] cameraJitter__sidewalk  352x240 -> 168x112  ROI 800-1200  guided ROI frames 201  sampled 150  CPB models 1  memory frames 50  guidance sparse
+  disputed px 13745 (92/frame, 49% GT-fg)  agreement check OK  0.3 min
+  F (official, working size): cpb 0.696  guidance 0.986  framework 0.807  framework_blk 0.929  oracle 0.998
+  == 11/49 videos, elapsed 2.7 min ==
+[12/49] cameraJitter__traffic  320x240 -> 160x120  ROI 900-1570  guided ROI frames 336  sampled 150  CPB models 1  memory frames 50  guidance sparse
+  disputed px 101375 (676/frame, 31% GT-fg)  agreement check OK  0.2 min
+  F (official, working size): cpb 0.764  guidance 0.914  framework 0.799  framework_blk 0.907  oracle 0.966
+  == 12/49 videos, elapsed 2.9 min ==
+[13/49] dynamicBackground__boats  320x240 -> 160x120  ROI 1900-7999  guided ROI frames 3050  sampled 150  CPB models 1  memory frames 50  guidance sparse
+  disputed px 4659 (31/frame, 78% GT-fg)  agreement check OK  0.2 min
+  F (official, working size): cpb 0.761  guidance 0.949  framework 0.928  framework_blk 0.949  oracle 0.996
+  == 13/49 videos, elapsed 3.2 min ==
+[14/49] dynamicBackground__canoe  320x240 -> 160x120  ROI 800-1189  guided ROI frames 195  sampled 150  CPB models 1  memory frames 50  guidance sparse
+  disputed px 24908 (166/frame, 86% GT-fg)  agreement check OK  0.3 min
+  F (official, working size): cpb 0.879  guidance 0.958  framework 0.957  framework_blk 0.954  oracle 0.986
+  == 14/49 videos, elapsed 3.5 min ==
+[15/49] dynamicBackground__fall  720x480 -> 168x112  ROI 1000-4000  guided ROI frames 1501  sampled 150  CPB models 1  memory frames 50  guidance sparse
+  disputed px 151854 (1012/frame, 6% GT-fg)  agreement check OK  0.6 min
+  F (official, working size): cpb 0.767  guidance 0.435  framework 0.463  framework_blk 0.439  oracle 0.992
+  == 15/49 videos, elapsed 4.1 min ==
+[16/49] dynamicBackground__fountain01  432x288 -> 168x112  ROI 400-1184  guided ROI frames 393  sampled 150  CPB models 1  memory frames 50  guidance sparse      
+  disputed px 103110 (687/frame, 1% GT-fg)  agreement check OK  0.4 min
+  F (official, working size): cpb 0.221  guidance 0.044  framework 0.050  framework_blk 0.052  oracle 0.903
+  == 16/49 videos, elapsed 4.5 min ==
+[17/49] dynamicBackground__fountain02  432x288 -> 168x112  ROI 500-1499  guided ROI frames 500  sampled 150  CPB models 1  memory frames 50  guidance sparse      
+  disputed px 28491 (190/frame, 6% GT-fg)  agreement check OK  0.5 min
+  F (official, working size): cpb 0.839  guidance 0.247  framework 0.320  framework_blk 0.254  oracle 0.942
+  == 17/49 videos, elapsed 5.0 min ==
+[18/49] dynamicBackground__overpass  320x240 -> 160x120  ROI 1000-3000  guided ROI frames 1001  sampled 150  CPB models 1  memory frames 50  guidance sparse      
+  disputed px 11904 (79/frame, 64% GT-fg)  agreement check OK  0.4 min
+  F (official, working size): cpb 0.844  guidance 0.983  framework 0.923  framework_blk 0.978  oracle 0.999
+  == 18/49 videos, elapsed 5.4 min ==
+[19/49] intermittentObjectMotion__abandonedBox  432x288 -> 168x112  ROI 2450-4500
+  guided ROI frames 1026  sampled 150  CPB models 1  memory frames 50  guidance sparse
+  disputed px 19868 (132/frame, 29% GT-fg)  agreement check OK  0.4 min
+  F (official, working size): cpb 0.516  guidance 0.440  framework 0.521  framework_blk 0.425  oracle 0.983
+  == 19/49 videos, elapsed 5.9 min ==
+[20/49] intermittentObjectMotion__parking  320x240 -> 160x120  ROI 1100-2500  guided ROI frames 701  sampled 150  CPB models 1  memory frames 50  guidance sparse 
+  disputed px 19292 (129/frame, 4% GT-fg)  agreement check OK  0.3 min
+  F (official, working size): cpb 0.398  guidance 0.769  framework 0.401  framework_blk 0.744  oracle 0.994
+  == 20/49 videos, elapsed 6.2 min ==
+[21/49] intermittentObjectMotion__sofa  320x240 -> 160x120  ROI 500-2750  guided ROI frames 1126  sampled 150  CPB models 1  memory frames 50  guidance sparse    
+  disputed px 564367 (3762/frame, 9% GT-fg)  agreement check OK  0.4 min
+  F (official, working size): cpb 0.656  guidance 0.324  framework 0.393  framework_blk 0.318  oracle 0.985
+  == 21/49 videos, elapsed 6.6 min ==
+[22/49] intermittentObjectMotion__streetLight  320x240 -> 160x120  ROI 175-3200  
+guided ROI frames 1513  sampled 150  CPB models 1  memory frames 50  guidance sparse
+  disputed px 21205 (141/frame, 15% GT-fg)  agreement check OK  0.4 min
+  F (official, working size): cpb 0.977  guidance 0.351  framework 0.611  framework_blk 0.387  oracle 0.998
+  == 22/49 videos, elapsed 7.0 min ==
+[23/49] intermittentObjectMotion__tramstop  432x288 -> 168x112  ROI 1320-3200  guided ROI frames 941  sampled 150  CPB models 2  memory frames 50  guidance sparse
+  model switches over the ROI: 0
+  disputed px 52381 (349/frame, 20% GT-fg)  agreement check OK  2.2 min
+  F (official, working size): cpb 0.374  guidance 0.510  framework 0.402  framework_blk 0.499  oracle 0.920
+  == 23/49 videos, elapsed 9.2 min ==
+[24/49] intermittentObjectMotion__winterDriveway  320x240 -> 160x120  ROI 1000-25
+00  guided ROI frames 751  sampled 150  CPB models 1  memory frames 50  guidance sparse
+  disputed px 493325 (3289/frame, 1% GT-fg)  agreement check OK  0.5 min
+  F (official, working size): cpb 0.151  guidance 0.085  framework 0.071  framework_blk 0.087  oracle 0.911
+  == 24/49 videos, elapsed 9.7 min ==
+[25/49] lowFramerate__port_0_17fps  640x480 -> 160x120  ROI 1000-3000  guided ROI frames 1001  sampled 150  CPB models 1  memory frames 50  guidance sparse       
+  disputed px 84440 (1126/frame, 0% GT-fg)  agreement check OK  0.3 min
+  F (official, working size): cpb 0.018  guidance 0.000  framework 0.001  framework_blk 0.001  oracle 0.170
+  == 25/49 videos, elapsed 10.0 min ==
+[26/49] lowFramerate__tramCrossroad_1fps  640x350 -> 184x104  ROI 400-900  guided ROI frames 251  sampled 150  CPB models 1  memory frames 50  guidance sparse    
+  disputed px 3539 (47/frame, 70% GT-fg)  agreement check OK  0.2 min
+  F (official, working size): cpb 0.878  guidance 0.884  framework 0.904  framework_blk 0.885  oracle 0.983
+  == 26/49 videos, elapsed 10.2 min ==
+[27/49] lowFramerate__tunnelExit_0_35fps  700x440 -> 176x112  ROI 2000-4000  guided ROI frames 1001  sampled 150  CPB models 1  memory frames 50  guidance sparse 
+  disputed px 39673 (529/frame, 27% GT-fg)  agreement check OK  0.2 min
+  F (official, working size): cpb 0.533  guidance 0.763  framework 0.647  framework_blk 0.762  oracle 0.990
+  == 27/49 videos, elapsed 10.4 min ==
+[28/49] lowFramerate__turnpike_0_5fps  320x240 -> 160x120  ROI 800-1500  guided ROI frames 351  sampled 150  CPB models 1  memory frames 50  guidance sparse      
+  disputed px 27286 (364/frame, 51% GT-fg)  agreement check OK  0.2 min
+  F (official, working size): cpb 0.883  guidance 0.938  framework 0.900  framework_blk 0.937  oracle 0.985
+  == 28/49 videos, elapsed 10.5 min ==
+[29/49] nightVideos__bridgeEntry  630x430 -> 168x112  ROI 1000-2500  guided ROI frames 751  sampled 150  CPB models 1  memory frames 50  guidance sparse
+  disputed px 10939 (146/frame, 18% GT-fg)  agreement check OK  0.2 min
+  F (official, working size): cpb 0.336  guidance 0.694  framework 0.428  framework_blk 0.698  oracle 0.916
+  == 29/49 videos, elapsed 10.7 min ==
+[30/49] nightVideos__busyBoulvard  640x364 -> 184x104  ROI 730-2760  guided ROI frames 1016  sampled 150  CPB models 1  memory frames 50  guidance sparse
+  disputed px 12782 (170/frame, 20% GT-fg)  agreement check OK  0.2 min
+  F (official, working size): cpb 0.251  guidance 0.316  framework 0.293  framework_blk 0.315  oracle 0.608
+  == 30/49 videos, elapsed 10.9 min ==
+[31/49] nightVideos__fluidHighway  700x450 -> 176x112  ROI 400-1364  guided ROI frames 483  sampled 150  CPB models 1  memory frames 50  guidance sparse
+  disputed px 29248 (390/frame, 23% GT-fg)  agreement check OK  0.2 min
+  F (official, working size): cpb 0.372  guidance 0.508  framework 0.426  framework_blk 0.484  oracle 0.784
+  == 31/49 videos, elapsed 11.1 min ==
+[32/49] nightVideos__streetCornerAtNight  595x245 -> 216x88  ROI 800-5200  guided ROI frames 2201  sampled 150  CPB models 1  memory frames 50  guidance sparse   
+  disputed px 13650 (182/frame, 23% GT-fg)  agreement check OK  0.2 min
+  F (official, working size): cpb 0.602  guidance 0.691  framework 0.680  framework_blk 0.796  oracle 0.973
+  == 32/49 videos, elapsed 11.3 min ==
+[33/49] nightVideos__tramStation  480x295 -> 176x112  ROI 500-3000  guided ROI frames 1251  sampled 150  CPB models 1  memory frames 50  guidance sparse
+  disputed px 14130 (188/frame, 55% GT-fg)  agreement check OK  0.2 min
+  F (official, working size): cpb 0.794  guidance 0.764  framework 0.820  framework_blk 0.766  oracle 0.945
+  == 33/49 videos, elapsed 11.5 min ==
+[34/49] nightVideos__winterStreet  624x420 -> 168x112  ROI 900-1785  guided ROI frames 443  sampled 150  CPB models 1  memory frames 50  guidance sparse
+  disputed px 38971 (527/frame, 21% GT-fg)  agreement check OK  0.2 min
+  F (official, working size): cpb 0.450  guidance 0.805  framework 0.535  framework_blk 0.791  oracle 0.914
+  == 34/49 videos, elapsed 11.7 min ==
+[35/49] shadow__backdoor  320x240 -> 160x120  ROI 400-2000  guided ROI frames 801  sampled 150  CPB models 1  memory frames 50  guidance sparse
+  disputed px 70651 (471/frame, 7% GT-fg)  agreement check OK  0.4 min
+  F (official, working size): cpb 0.787  guidance 0.654  framework 0.624  framework_blk 0.654  oracle 0.993
+  == 35/49 videos, elapsed 12.1 min ==
+[36/49] shadow__bungalows  360x240 -> 168x112  ROI 300-1700  guided ROI frames 701  sampled 150  CPB models 1  memory frames 50  guidance sparse
+  disputed px 53443 (356/frame, 41% GT-fg)  agreement check OK  0.4 min
+  F (official, working size): cpb 0.807  guidance 0.973  framework 0.885  framework_blk 0.971  oracle 0.997
+  == 36/49 videos, elapsed 12.4 min ==
+[37/49] shadow__busStation  360x240 -> 168x112  ROI 300-1250  guided ROI frames 476  sampled 150  CPB models 1  memory frames 50  guidance sparse
+  disputed px 36454 (243/frame, 33% GT-fg)  agreement check OK  0.3 min
+  F (official, working size): cpb 0.840  guidance 0.969  framework 0.877  framework_blk 0.964  oracle 0.990
+  == 37/49 videos, elapsed 12.8 min ==
+[38/49] shadow__copyMachine  720x480 -> 168x112  ROI 500-3400  guided ROI frames 1451  sampled 150  CPB models 1  memory frames 50  guidance sparse
+  disputed px 262612 (1751/frame, 34% GT-fg)  agreement check OK  0.4 min
+  F (official, working size): cpb 0.587  guidance 0.759  framework 0.758  framework_blk 0.755  oracle 0.987
+  == 38/49 videos, elapsed 13.2 min ==
+[39/49] shadow__cubicle  352x240 -> 168x112  ROI 1100-7400  guided ROI frames 3151  sampled 150  CPB models 1  memory frames 50  guidance sparse
+  disputed px 391156 (2608/frame, 1% GT-fg)  agreement check OK  0.3 min
+  F (official, working size): cpb 0.214  guidance 0.985  framework 0.221  framework_blk 0.866  oracle 0.996
+  == 39/49 videos, elapsed 13.5 min ==
+[40/49] shadow__peopleInShade  380x244 -> 176x112  ROI 250-1199  guided ROI frames 475  sampled 150  CPB models 1  memory frames 50  guidance sparse
+  disputed px 75599 (504/frame, 12% GT-fg)  agreement check OK  0.4 min
+  F (official, working size): cpb 0.858  guidance 0.927  framework 0.854  framework_blk 0.928  oracle 0.999
+  == 40/49 videos, elapsed 13.9 min ==
+[41/49] thermal__corridor  320x240 -> 160x120  ROI 500-5400  guided ROI frames 2451  sampled 150  CPB models 1  memory frames 50  guidance sparse
+  disputed px 56841 (379/frame, 23% GT-fg)  agreement check OK  0.3 min
+  F (official, working size): cpb 0.816  guidance 0.832  framework 0.808  framework_blk 0.859  oracle 0.952
+  == 41/49 videos, elapsed 14.2 min ==
+[42/49] thermal__diningRoom  320x240 -> 160x120  ROI 700-3700  guided ROI frames 1501  sampled 150  CPB models 1  memory frames 50  guidance sparse
+  disputed px 158645 (1058/frame, 23% GT-fg)  agreement check OK  0.3 min
+  F (official, working size): cpb 0.811  guidance 0.848  framework 0.799  framework_blk 0.872  oracle 0.979
+  == 42/49 videos, elapsed 14.4 min ==
+[43/49] thermal__lakeSide  320x240 -> 160x120  ROI 1000-6500  guided ROI frames 2751  sampled 150  CPB models 1  memory frames 50  guidance sparse
+  disputed px 710157 (4734/frame, 3% GT-fg)  agreement check OK  0.4 min
+  F (official, working size): cpb 0.455  guidance 0.106  framework 0.136  framework_blk 0.111  oracle 0.699
+  == 43/49 videos, elapsed 14.9 min ==
+[44/49] thermal__library  320x240 -> 160x120  ROI 600-4900  guided ROI frames 2151  sampled 150  CPB models 1  memory frames 50  guidance sparse
+  disputed px 473757 (3158/frame, 4% GT-fg)  agreement check OK  0.3 min
+  F (official, working size): cpb 0.922  guidance 0.698  framework 0.798  framework_blk 0.781  oracle 0.974
+  == 44/49 videos, elapsed 15.2 min ==
+[45/49] thermal__park  352x288 -> 152x128  ROI 250-600  guided ROI frames 176  sampled 150  CPB models 1  memory frames 50  guidance sparse
+  disputed px 30964 (206/frame, 73% GT-fg)  agreement check OK  0.4 min
+  F (official, working size): cpb 0.713  guidance 0.901  framework 0.833  framework_blk 0.899  oracle 0.960
+  == 45/49 videos, elapsed 15.5 min ==
+[46/49] turbulence__turbulence0  720x480 -> 168x112  ROI 1000-5000  guided ROI frames 2001  sampled 150  CPB models 1  memory frames 50  guidance sparse
+  disputed px 44393 (592/frame, 2% GT-fg)  agreement check OK  0.2 min
+  F (official, working size): cpb 0.077  guidance 0.602  framework 0.081  framework_blk 0.576  oracle 0.871
+  == 46/49 videos, elapsed 15.8 min ==
+[47/49] turbulence__turbulence1  720x480 -> 168x112  ROI 1200-4000  guided ROI frames 1401  sampled 150  CPB models 1  memory frames 50  guidance sparse
+  disputed px 30552 (407/frame, 5% GT-fg)  agreement check OK  0.2 min
+  F (official, working size): cpb 0.460  guidance 0.042  framework 0.198  framework_blk 0.056  oracle 0.553
+  == 47/49 videos, elapsed 16.0 min ==
+[48/49] turbulence__turbulence2  645x315 -> 200x96  ROI 500-4500  guided ROI frames 2001  sampled 150  CPB models 1  memory frames 50  guidance sparse
+  disputed px 424 (6/frame, 92% GT-fg)  agreement check OK  0.1 min
+  F (official, working size): cpb 0.810  guidance 0.000  framework 0.810  framework_blk 0.000  oracle 0.840
+  == 48/49 videos, elapsed 16.1 min ==
+[49/49] turbulence__turbulence3  720x486 -> 168x112  ROI 800-2200  guided ROI frames 701  sampled 150  CPB models 1  memory frames 50  guidance sparse
+  disputed px 22898 (305/frame, 44% GT-fg)  agreement check OK  0.2 min
+  F (official, working size): cpb 0.721  guidance 0.496  framework 0.706  framework_blk 0.508  oracle 0.872
+  == 49/49 videos, elapsed 16.3 min ==
+EXTRACT v2 finished: {'ok': 49}  (16.3 min)
+(.venv) <work>\v2_diag_code
+python -u arbiter_v2.py train --work ..\arbiter_runs_v2_detic --features ALL,-A,-M --name detic
+
+### 2026-12-03 03:23:54 TRAIN  features=ALL,-A,-M (25): cpb_says_fg, cpb_score, supp_norm, chan_votes, resid_z, rpb, spb, spq, guid_prob, guid_prob_loc, guid_bdist, guid_blob, cpb_occ, guid_occ, disagree_occ, cpb_blob, frame_cpb_frac, frame_guid_frac, frame_dis_frac, frame_iou, frame_luma, frame_dluma, motion, cpb_prev_occ, guid_prev
+    hidden=64,64  lr=0.002  batch=4096  wd=1e-05  epochs<=30  patience=4  seeds=3  cap/video=40000
+SPLIT  train 39 videos | val 10 videos: badWeather__skating, baseline__office, cameraJitter__sidewalk, dynamicBackground__boats, intermittentObjectMotion__winterDriveway, lowFramerate__tramCrossroad_1fps, nightVideos__winterStreet, shadow__cubicle, thermal__park, turbulence__turbulence3
+  training rows 1,118,042 (21.9% GT-fg) | validation rows 1,187,370 (6.6% GT-fg)
+  system (validation videos)     F official F per-frame  bal-acc on disputes
+  CPB stage 1 (always CPB)           0.6290      0.6653                0.367
+  guidance (always guidance)         0.7670      0.7817                0.633
+  framework (paper stage 2)          0.6508      0.6800                0.461
+  framework (block-repl.)            0.7541      0.7685                0.629
+  oracle (perfect arbiter)           0.9612      0.9549                1.000
+
+  --- seed 0 ---
+    ep  1  train loss 0.3152 | val loss 0.3323  bal-acc 0.874  AUC 0.949  F(official) 0.8383  F(per-frame) 0.8429  (3.5s)
+    ep  2  train loss 0.2125 | val loss 0.3426  bal-acc 0.866  AUC 0.943  F(official) 0.8413  F(per-frame) 0.8789  (9.7s)
+    ep  3  train loss 0.1882 | val loss 0.3925  bal-acc 0.818  AUC 0.926  F(official) 0.8198  F(per-frame) 0.8736  (10.2s)
+    ep  4  train loss 0.1750 | val loss 0.4099  bal-acc 0.809  AUC 0.918  F(official) 0.8183  F(per-frame) 0.8712  (10.0s)
+    ep  5  train loss 0.1663 | val loss 0.4325  bal-acc 0.801  AUC 0.907  F(official) 0.8180  F(per-frame) 0.8692  (10.8s)
+  seed 0: best epoch 1  F(official) 0.8383  per-frame 0.8429  bal-acc 0.874  AUC 0.949
+
+  --- seed 1 ---
+    ep  1  train loss 0.2927 | val loss 0.3008  bal-acc 0.870  AUC 0.942  F(official) 0.8457  F(per-frame) 0.8508  (10.4s)
+    ep  2  train loss 0.2130 | val loss 0.3353  bal-acc 0.810  AUC 0.919  F(official) 0.8355  F(per-frame) 0.8493  (10.1s)
+    ep  3  train loss 0.1926 | val loss 0.3538  bal-acc 0.802  AUC 0.912  F(official) 0.8341  F(per-frame) 0.8607  (9.4s)
+    ep  4  train loss 0.1800 | val loss 0.4008  bal-acc 0.797  AUC 0.896  F(official) 0.8263  F(per-frame) 0.8417  (9.4s)
+    ep  5  train loss 0.1707 | val loss 0.4040  bal-acc 0.796  AUC 0.888  F(official) 0.8277  F(per-frame) 0.8470  (10.2s)
+  seed 1: best epoch 1  F(official) 0.8457  per-frame 0.8508  bal-acc 0.870  AUC 0.942
+
+  --- seed 2 ---
+    ep  1  train loss 0.2766 | val loss 0.4097  bal-acc 0.801  AUC 0.906  F(official) 0.8197  F(per-frame) 0.8678  (9.6s)
+    ep  2  train loss 0.2025 | val loss 0.4759  bal-acc 0.782  AUC 0.889  F(official) 0.8163  F(per-frame) 0.8554  (10.2s)
+    ep  3  train loss 0.1811 | val loss 0.5018  bal-acc 0.781  AUC 0.884  F(official) 0.8151  F(per-frame) 0.8582  (10.4s)
+    ep  4  train loss 0.1695 | val loss 0.5126  bal-acc 0.785  AUC 0.885  F(official) 0.8087  F(per-frame) 0.8592  (10.2s)
+    ep  5  train loss 0.1603 | val loss 0.5139  bal-acc 0.784  AUC 0.875  F(official) 0.8105  F(per-frame) 0.8475  (7.7s)
+  seed 2: best epoch 1  F(official) 0.8197  per-frame 0.8678  bal-acc 0.801  AUC 0.906
+
+========================================================================================================
+  VALIDATION (10 videos, one per category)   threshold chosen on validation: 0.900 (0.5 also shown)
+========================================================================================================
+  system (validation videos)     F official F per-frame  bal-acc on disputes     
+  CPB stage 1 (always CPB)           0.6290      0.6653                0.367     
+  guidance (always guidance)         0.7670      0.7817                0.633     
+  framework (paper stage 2)          0.6508      0.6800                0.461     
+  framework (block-repl.)            0.7541      0.7685                0.629     
+  oracle (perfect arbiter)           0.9612      0.9549                1.000     
+  MLP arbiter, thr 0.5               0.8346      0.8538   (+-0.0109 over 3 seeds)
+  MLP arbiter, thr 0.900             0.8815      0.8862   (+-0.0118)
+  gain vs framework +0.2306 | vs guidance +0.1145 | vs CPB +0.2524 | oracle gap left 0.0797
+
+  per validation video (official F; MLP = seed mean at thr 0.900):
+  video                                         CPB   guid  frmwk    blk    MLP oracle  disputes
+  badWeather__skating                         0.868  0.681  0.709  0.715  0.934  0.988     78129
+  baseline__office                            0.838  0.897  0.794  0.911  0.983  0.993    109984
+  cameraJitter__sidewalk                      0.696  0.986  0.807  0.929  0.983  0.998     13745
+  dynamicBackground__boats                    0.761  0.949  0.928  0.949  0.963  0.996      4659
+  intermittentObjectMotion__winterDriveway    0.151  0.085  0.071  0.087  0.717  0.911    493325
+  lowFramerate__tramCrossroad_1fps            0.878  0.884  0.904  0.885  0.925  0.983      3539
+  nightVideos__winterStreet                   0.450  0.805  0.535  0.791  0.781  0.914     38971
+  shadow__cubicle                             0.214  0.985  0.221  0.866  0.986  0.996    391156
+  thermal__park                               0.713  0.901  0.833  0.899  0.890  0.960     30964
+  turbulence__turbulence3                     0.721  0.496  0.706  0.508  0.653  0.872     22898
+
+  model (train videos only, best seed) -> ..\arbiter_runs_v2_detic\models\mlp_detic.npz
+
+  REFIT on train + validation videos, 1 epochs (median best epoch), threshold 0.900 kept
+  final model for the external datasets -> ..\arbiter_runs_v2_detic\models\mlp_detic_final.npz
+(.venv) <work>\v2_diag_code
+python -u arbiter_v2.py train --work ..\arbiter_runs_v2_detic --features ALL,-A --name detic_mem
+
+### 2026-12-03 03:29:18 TRAIN  features=ALL,-A (28): cpb_says_fg, cpb_score, supp_norm, chan_votes, resid_z, rpb, spb, spq, guid_prob, guid_prob_loc, guid_bdist, guid_blob, cpb_occ, guid_occ, disagree_occ, cpb_blob, frame_cpb_frac, frame_guid_frac, frame_dis_frac, frame_iou, frame_luma, frame_dluma, motion, cpb_prev_occ, guid_prev, mem_prob, mem_freq, mem_dprob
+    hidden=64,64  lr=0.002  batch=4096  wd=1e-05  epochs<=30  patience=4  seeds=3  cap/video=40000
+SPLIT  train 39 videos | val 10 videos: badWeather__skating, baseline__office, cameraJitter__sidewalk, dynamicBackground__boats, intermittentObjectMotion__winterDriveway, lowFramerate__tramCrossroad_1fps, nightVideos__winterStreet, shadow__cubicle, thermal__park, turbulence__turbulence3
+  training rows 1,118,042 (21.9% GT-fg) | validation rows 1,187,370 (6.6% GT-fg)
+  system (validation videos)     F official F per-frame  bal-acc on disputes
+  CPB stage 1 (always CPB)           0.6290      0.6653                0.367
+  guidance (always guidance)         0.7670      0.7817                0.633
+  framework (paper stage 2)          0.6508      0.6800                0.461
+  framework (block-repl.)            0.7541      0.7685                0.629
+  oracle (perfect arbiter)           0.9612      0.9549                1.000
+
+  --- seed 0 ---
+    ep  1  train loss 0.2905 | val loss 0.2583  bal-acc 0.909  AUC 0.969  F(official) 0.8912  F(per-frame) 0.8942  (2.6s)
+    ep  2  train loss 0.1988 | val loss 0.2601  bal-acc 0.899  AUC 0.970  F(official) 0.8983  F(per-frame) 0.9015  (2.7s)
+    ep  3  train loss 0.1747 | val loss 0.2865  bal-acc 0.910  AUC 0.970  F(official) 0.8874  F(per-frame) 0.8935  (4.4s)
+    ep  4  train loss 0.1621 | val loss 0.2855  bal-acc 0.911  AUC 0.972  F(official) 0.8883  F(per-frame) 0.8940  (4.3s)
+    ep  5  train loss 0.1531 | val loss 0.3022  bal-acc 0.911  AUC 0.971  F(official) 0.8708  F(per-frame) 0.8871  (3.2s)
+  seed 0: best epoch 1  F(official) 0.8912  per-frame 0.8942  bal-acc 0.909  AUC 0.969
+
+  --- seed 1 ---
+    ep  1  train loss 0.2863 | val loss 0.2623  bal-acc 0.907  AUC 0.974  F(official) 0.8908  F(per-frame) 0.8995  (2.7s)
+    ep  2  train loss 0.2008 | val loss 0.2743  bal-acc 0.907  AUC 0.974  F(official) 0.8899  F(per-frame) 0.8948  (2.8s)
+    ep  3  train loss 0.1770 | val loss 0.2773  bal-acc 0.903  AUC 0.976  F(official) 0.8928  F(per-frame) 0.8982  (3.3s)
+    ep  4  train loss 0.1643 | val loss 0.2924  bal-acc 0.911  AUC 0.975  F(official) 0.8847  F(per-frame) 0.8919  (4.6s)
+    ep  5  train loss 0.1546 | val loss 0.3014  bal-acc 0.906  AUC 0.975  F(official) 0.8802  F(per-frame) 0.8920  (4.1s)
+  seed 1: best epoch 1  F(official) 0.8908  per-frame 0.8995  bal-acc 0.907  AUC 0.974
+
+  --- seed 2 ---
+    ep  1  train loss 0.2813 | val loss 0.2988  bal-acc 0.877  AUC 0.966  F(official) 0.8831  F(per-frame) 0.8922  (3.1s)
+    ep  2  train loss 0.1997 | val loss 0.3351  bal-acc 0.873  AUC 0.959  F(official) 0.8796  F(per-frame) 0.8904  (2.8s)
+    ep  3  train loss 0.1750 | val loss 0.3660  bal-acc 0.878  AUC 0.950  F(official) 0.8609  F(per-frame) 0.8799  (3.3s)
+    ep  4  train loss 0.1628 | val loss 0.3592  bal-acc 0.880  AUC 0.957  F(official) 0.8663  F(per-frame) 0.8833  (3.1s)
+    ep  5  train loss 0.1532 | val loss 0.3870  bal-acc 0.877  AUC 0.951  F(official) 0.8629  F(per-frame) 0.8812  (3.1s)
+  seed 2: best epoch 1  F(official) 0.8831  per-frame 0.8922  bal-acc 0.877  AUC 0.966
+
+========================================================================================================
+  VALIDATION (10 videos, one per category)   threshold chosen on validation: 0.750 (0.5 also shown)
+========================================================================================================
+  system (validation videos)     F official F per-frame  bal-acc on disputes     
+  CPB stage 1 (always CPB)           0.6290      0.6653                0.367     
+  guidance (always guidance)         0.7670      0.7817                0.633     
+  framework (paper stage 2)          0.6508      0.6800                0.461     
+  framework (block-repl.)            0.7541      0.7685                0.629     
+  oracle (perfect arbiter)           0.9612      0.9549                1.000     
+  MLP arbiter, thr 0.5               0.8884      0.8953   (+-0.0038 over 3 seeds)
+  MLP arbiter, thr 0.750             0.8981      0.9052   (+-0.0041)
+  gain vs framework +0.2473 | vs guidance +0.1311 | vs CPB +0.2691 | oracle gap left 0.0631
+
+  per validation video (official F; MLP = seed mean at thr 0.750):
+  video                                         CPB   guid  frmwk    blk    MLP oracle  disputes
+  badWeather__skating                         0.868  0.681  0.709  0.715  0.957  0.988     78129
+  baseline__office                            0.838  0.897  0.794  0.911  0.983  0.993    109984
+  cameraJitter__sidewalk                      0.696  0.986  0.807  0.929  0.971  0.998     13745
+  dynamicBackground__boats                    0.761  0.949  0.928  0.949  0.960  0.996      4659
+  intermittentObjectMotion__winterDriveway    0.151  0.085  0.071  0.087  0.741  0.911    493325
+  lowFramerate__tramCrossroad_1fps            0.878  0.884  0.904  0.885  0.946  0.983      3539
+  nightVideos__winterStreet                   0.450  0.805  0.535  0.791  0.819  0.914     38971
+  shadow__cubicle                             0.214  0.985  0.221  0.866  0.969  0.996    391156
+  thermal__park                               0.713  0.901  0.833  0.899  0.909  0.960     30964
+  turbulence__turbulence3                     0.721  0.496  0.706  0.508  0.727  0.872     22898
+
+  model (train videos only, best seed) -> ..\arbiter_runs_v2_detic\models\mlp_detic_mem.npz
+
+  REFIT on train + validation videos, 1 epochs (median best epoch), threshold 0.750 kept
+  final model for the external datasets -> ..\arbiter_runs_v2_detic\models\mlp_detic_mem_final.npz

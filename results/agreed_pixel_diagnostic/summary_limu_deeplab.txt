@@ -1,0 +1,39 @@
+
+==============================================================================================================
+../runs/diag_limu_deeplab.json   (3 sequences)
+==============================================================================================================
+PER-FRAME F (mean over sequences)   gain vs MLP
+  MLP              0.7672   +0.0000
+  oracle           0.8598   +0.0926
+  MLP+C1           0.7854   +0.0181
+  MLP+C2           0.7842   +0.0170
+  MLP+C3           0.8437   +0.0765
+  MLP+C3w          0.8480   +0.0808
+  MLP+C4           0.7749   +0.0077
+  MLP+C5           0.8462   +0.0790
+  MLP+ABG          0.8837   +0.1165
+  MLP+C6           0.7690   +0.0018
+  MLP+AFG          0.7733   +0.0061
+  oracle+C5        0.9340   +0.1668
+  oracle+ABG       0.9688   +0.2016
+  oracle+ABG+AFG   0.9863   +0.2191
+
+per sequence:        MLP     oracle     MLP+C5    MLP+ABG     MLP+C3     MLP+C2
+  CameraParameter        0.8236     0.9087     0.8865     0.9147     0.8821     0.8482
+  Intersection           0.7335     0.7885     0.8570     0.9401     0.8542     0.7483
+  LightSwitch            0.7446     0.8821     0.7951     0.7965     0.7947     0.7561
+
+PIXEL COMPOSITION (valid pixels, working resolution, pooled):  agreed-bg 94.895%  agreed-fg 1.172%  disputed 3.932%
+  GT-fg share of pixels 2.026%;  agreed MISSES = 0.242% of pixels = 11.9% of GT foreground
+  agreed FALSE ALARMS = 0.053% of pixels = 2.5% of the arbiter output
+
+CANDIDATE SETS        size(%px)  share of ABG/AFG  GT-fg rate in set  coverage of agreed misses (C6/AFG: agreed FA)   AUC: cpb_score  guid_prob  -dist   n
+  C1              1.748%             1.8%              0.022                           15.6%          0.585      0.881   0.901  88564
+  C2              0.565%             0.6%              0.084                           19.7%          0.698      0.603   0.703  76055
+  C3              4.048%             4.3%              0.046                           76.6%          0.686      0.686   0.768  189956
+  C3w             6.803%             7.2%              0.030                           83.5%          0.687      0.761   0.822  198315
+  C4              0.051%             0.1%              0.344                            7.2%          0.475      0.564   0.513  7251
+  C5              5.294%             5.6%              0.036                           78.8%          0.651      0.700   0.802  193649
+  ABG            94.895%           100.0%              0.003                          100.0%          0.709      0.913   0.917  226500
+  C6    (FA)      0.082%             7.0%              0.714                           44.3%          0.509      0.572   0.500  11901
+  AFG   (FA)      1.172%           100.0%              0.955                          100.0%          0.586      0.807   0.500  77460

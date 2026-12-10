@@ -1,0 +1,34 @@
+lasiesta I_BS_01 Detic all LVIS, s>=0.5 0.820  Detic paper-12 (LVIS s 0.935  Detic paper-12, s>=0.3 0.935  DeepLabV3+ 0.818  PSPNet 0.791
+lasiesta I_BS_02 Detic all LVIS, s>=0.5 0.150  Detic paper-12 (LVIS s 0.969  Detic paper-12, s>=0.3 0.925  DeepLabV3+ 0.647  PSPNet 0.752
+lasiesta I_CA_01 Detic all LVIS, s>=0.5 0.777  Detic paper-12 (LVIS s 0.976  Detic paper-12, s>=0.3 0.984  DeepLabV3+ 0.976  PSPNet 0.936
+lasiesta I_CA_02 Detic all LVIS, s>=0.5 0.483  Detic paper-12 (LVIS s 0.972  Detic paper-12, s>=0.3 0.953  DeepLabV3+ 0.781  PSPNet 0.942
+lasiesta I_IL_01 Detic all LVIS, s>=0.5 0.408  Detic paper-12 (LVIS s 0.944  Detic paper-12, s>=0.3 0.956  DeepLabV3+ 0.947  PSPNet 0.897
+lasiesta I_IL_02 Detic all LVIS, s>=0.5 0.164  Detic paper-12 (LVIS s 0.650  Detic paper-12, s>=0.3 0.642  DeepLabV3+ 0.929  PSPNet 0.929
+lasiesta I_MB_01 Detic all LVIS, s>=0.5 0.282  Detic paper-12 (LVIS s 0.871  Detic paper-12, s>=0.3 0.802  DeepLabV3+ 0.621  PSPNet 0.636
+lasiesta I_MB_02 Detic all LVIS, s>=0.5 0.541  Detic paper-12 (LVIS s 0.882  Detic paper-12, s>=0.3 0.861  DeepLabV3+ 0.902  PSPNet 0.878
+lasiesta I_OC_01 Detic all LVIS, s>=0.5 0.228  Detic paper-12 (LVIS s 0.578  Detic paper-12, s>=0.3 0.495  DeepLabV3+ 0.466  PSPNet 0.436
+lasiesta I_OC_02 Detic all LVIS, s>=0.5 0.725  Detic paper-12 (LVIS s 0.949  Detic paper-12, s>=0.3 0.948  DeepLabV3+ 0.852  PSPNet 0.863
+lasiesta I_SI_01 Detic all LVIS, s>=0.5 0.433  Detic paper-12 (LVIS s 0.931  Detic paper-12, s>=0.3 0.939  DeepLabV3+ 0.909  PSPNet 0.880
+lasiesta I_SI_02 Detic all LVIS, s>=0.5 0.620  Detic paper-12 (LVIS s 0.983  Detic paper-12, s>=0.3 0.963  DeepLabV3+ 0.949  PSPNet 0.930
+lasiesta O_CL_01 Detic all LVIS, s>=0.5 0.414  Detic paper-12 (LVIS s 0.434  Detic paper-12, s>=0.3 0.436  DeepLabV3+ 0.368  PSPNet 0.352
+lasiesta O_CL_02 Detic all LVIS, s>=0.5 0.413  Detic paper-12 (LVIS s 0.982  Detic paper-12, s>=0.3 0.981  DeepLabV3+ 0.879  PSPNet 0.856
+lasiesta O_RA_01 Detic all LVIS, s>=0.5 0.246  Detic paper-12 (LVIS s 0.279  Detic paper-12, s>=0.3 0.282  DeepLabV3+ 0.263  PSPNet 0.234
+lasiesta O_RA_02 Detic all LVIS, s>=0.5 0.855  Detic paper-12 (LVIS s 0.961  Detic paper-12, s>=0.3 0.954  DeepLabV3+ 0.945  PSPNet 0.915
+lasiesta O_SN_01 Detic all LVIS, s>=0.5 0.519  Detic paper-12 (LVIS s 0.557  Detic paper-12, s>=0.3 0.536  DeepLabV3+ 0.419  PSPNet 0.538
+lasiesta O_SN_02 Detic all LVIS, s>=0.5 0.129  Detic paper-12 (LVIS s 0.152  Detic paper-12, s>=0.3 0.135  DeepLabV3+ 0.120  PSPNet 0.123
+lasiesta O_SU_01 Detic all LVIS, s>=0.5 0.271  Detic paper-12 (LVIS s 0.271  Detic paper-12, s>=0.3 0.265  DeepLabV3+ 0.214  PSPNet 0.219
+lasiesta O_SU_02 Detic all LVIS, s>=0.5 0.159  Detic paper-12 (LVIS s 0.183  Detic paper-12, s>=0.3 0.176  DeepLabV3+ 0.161  PSPNet 0.157
+limu CameraParameter Detic all LVIS, s>=0.5 0.336  Detic paper-12 (LVIS s 0.736  Detic paper-12, s>=0.3 0.650  DeepLabV3+ 0.800  PSPNet 0.752
+limu Intersection Detic all LVIS, s>=0.5 0.501  Detic paper-12 (LVIS s 0.583  Detic paper-12, s>=0.3 0.386  DeepLabV3+ 0.566  PSPNet 0.515
+limu LightSwitch Detic all LVIS, s>=0.5 0.208  Detic paper-12 (LVIS s 0.615  Detic paper-12, s>=0.3 0.581  DeepLabV3+ 0.621  PSPNet 0.613
+wallflower Bootstrap Detic all LVIS, s>=0.5 0.731  Detic paper-12 (LVIS s 0.853  Detic paper-12, s>=0.3 0.837  DeepLabV3+ 0.819  PSPNet 0.711
+wallflower Camouflage Detic all LVIS, s>=0.5 0.960  Detic paper-12 (LVIS s 0.984  Detic paper-12, s>=0.3 0.984  DeepLabV3+ 0.986  PSPNet 0.977
+wallflower ForegroundAperture Detic all LVIS, s>=0.5 0.608  Detic paper-12 (LVIS s 0.922  Detic paper-12, s>=0.3 0.922  DeepLabV3+ 0.975  PSPNet 0.958
+wallflower LightSwitch Detic all LVIS, s>=0.5 0.478  Detic paper-12 (LVIS s 0.701  Detic paper-12, s>=0.3 0.689  DeepLabV3+ 0.614  PSPNet 0.671
+wallflower TimeOfDay Detic all LVIS, s>=0.5 0.239  Detic paper-12 (LVIS s 0.503  Detic paper-12, s>=0.3 0.490  DeepLabV3+ 0.375  PSPNet 0.233
+wallflower WavingTrees Detic all LVIS, s>=0.5 0.980  Detic paper-12 (LVIS s 0.973  Detic paper-12, s>=0.3 0.973  DeepLabV3+ 0.980  PSPNet 0.977
+
+MEAN over sequences (guidance alone, per-frame F; WallFlower: F on the evaluated frame)
+  lasiesta   Detic all LVIS, s>=0.5: 0.432  Detic paper-12 (LVIS synonyms), s>=0.5: 0.723  Detic paper-12, s>=0.3: 0.708  DeepLabV3+: 0.658  PSPNet: 0.663
+  limu       Detic all LVIS, s>=0.5: 0.348  Detic paper-12 (LVIS synonyms), s>=0.5: 0.645  Detic paper-12, s>=0.3: 0.539  DeepLabV3+: 0.662  PSPNet: 0.626
+  wallflower Detic all LVIS, s>=0.5: 0.666  Detic paper-12 (LVIS synonyms), s>=0.5: 0.822  Detic paper-12, s>=0.3: 0.816  DeepLabV3+: 0.791  PSPNet: 0.755

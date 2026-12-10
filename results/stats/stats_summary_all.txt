@@ -1,0 +1,94 @@
+
+MEAN PER-FRAME F (LIMU 3 seq., LASIESTA 20 seq.)
+  limu: Arbiter (DeepLab) 0.7672  Arbiter (PSPNet) 0.7541  ZBS 0.7774  Detic alone 0.6445  v2 Detic + memory 0.7897  v2 Detic 0.7754  v2 DeepLabV3+ + memory 0.7742  v2 PSPNet + memory 0.7834
+  lasiesta: Arbiter (DeepLab) 0.8651  Arbiter (PSPNet) 0.9061  ZBS 0.9046  Detic alone 0.7229  v2 Detic + memory 0.9274  v2 Detic 0.9178  v2 DeepLabV3+ + memory 0.8662  v2 PSPNet + memory 0.8990
+  wallflower (6 seq.): v2 Detic + memory 0.8860  Detic alone 0.8225  v2 Detic 0.8722  v2 DeepLabV3+ + memory 0.8236  v2 PSPNet + memory 0.8004
+
+  LASIESTA: v2 Detic + memory vs each competitor (difference = v2 Detic + memory - competitor, per-frame F, mean over sequences)
+  competitor                            theirs     diff   95% CI (hier. bootstrap)    W/L  p Wilcoxon   p Holm   p sign
+  Arbiter (DeepLab)                      0.865   +0.062   [+0.015, +0.138]      19/1      0.00032   0.0019    4e-05
+  Arbiter (PSPNet)                       0.906   +0.021   [+0.007, +0.035]      17/3       0.0017    0.006   0.0026
+  ZBS                                    0.905   +0.023   [-0.010, +0.072]      10/10         0.9      0.9        1
+  Detic alone                            0.723   +0.205   [+0.087, +0.327]      12/8        0.036    0.072      0.5
+  CPB                                    0.769   +0.159   [+0.096, +0.243]      19/1      3.8e-06  3.1e-05    4e-05
+  v2 Detic                               0.918   +0.010   [+0.003, +0.015]      17/3      0.00017   0.0012   0.0026
+  v2 DeepLabV3+ + memory                 0.866   +0.061   [+0.018, +0.126]      18/2       0.0012    0.006   0.0004
+  v2 PSPNet + memory                     0.899   +0.028   [+0.010, +0.049]      17/3       0.0014    0.006   0.0026
+
+  LASIESTA: v2 Detic vs each competitor (difference = v2 Detic - competitor, per-frame F, mean over sequences)
+  competitor                            theirs     diff   95% CI (hier. bootstrap)    W/L  p Wilcoxon   p Holm   p sign
+  Arbiter (DeepLab)                      0.865   +0.053   [+0.003, +0.129]      14/6        0.015    0.092     0.12
+  Arbiter (PSPNet)                       0.906   +0.012   [-0.002, +0.025]      14/6        0.058     0.17     0.12
+  ZBS                                    0.905   +0.013   [-0.020, +0.065]       9/11        0.57     0.57     0.82
+  Detic alone                            0.723   +0.195   [+0.080, +0.314]      11/9        0.058     0.17     0.82
+  CPB                                    0.769   +0.149   [+0.085, +0.234]      19/1      5.7e-06  4.6e-05    4e-05
+  v2 Detic + memory                      0.927   -0.010   [-0.015, -0.003]       3/17     0.00017   0.0012   0.0026
+  v2 DeepLabV3+ + memory                 0.866   +0.052   [+0.007, +0.117]      14/6        0.036     0.14     0.12
+  v2 PSPNet + memory                     0.899   +0.019   [-0.000, +0.039]      16/4        0.021     0.11    0.012
+
+  LASIESTA: v2 DeepLabV3+ + memory vs each competitor (difference = v2 DeepLabV3+ + memory - competitor, per-frame F, mean over sequences)
+  competitor                            theirs     diff   95% CI (hier. bootstrap)    W/L  p Wilcoxon   p Holm   p sign
+  Arbiter (DeepLab)                      0.865   +0.001   [-0.016, +0.018]       8/12        0.73        1      0.5
+  Arbiter (PSPNet)                       0.906   -0.040   [-0.102, +0.000]       9/11        0.55        1     0.82
+  ZBS                                    0.905   -0.038   [-0.114, +0.038]       7/13        0.18     0.71     0.26
+  Detic alone                            0.723   +0.143   [+0.044, +0.247]      12/8        0.076     0.38      0.5
+  CPB                                    0.769   +0.098   [+0.010, +0.190]      18/2       0.0032    0.022   0.0004
+  v2 Detic + memory                      0.927   -0.061   [-0.126, -0.018]       2/18      0.0012   0.0097   0.0004
+  v2 Detic                               0.918   -0.052   [-0.117, -0.007]       6/14       0.036     0.22     0.12
+  v2 PSPNet + memory                     0.899   -0.033   [-0.089, +0.002]      10/10        0.76        1        1
+
+  LASIESTA: v2 PSPNet + memory vs each competitor (difference = v2 PSPNet + memory - competitor, per-frame F, mean over sequences)
+  competitor                            theirs     diff   95% CI (hier. bootstrap)    W/L  p Wilcoxon   p Holm   p sign
+  Arbiter (DeepLab)                      0.865   +0.034   [-0.012, +0.104]      11/9          0.6        1     0.82
+  Arbiter (PSPNet)                       0.906   -0.007   [-0.019, +0.002]       7/13        0.35        1     0.26
+  ZBS                                    0.905   -0.006   [-0.048, +0.050]       7/13        0.31        1     0.26
+  Detic alone                            0.723   +0.176   [+0.058, +0.296]      12/8        0.083     0.41      0.5
+  CPB                                    0.769   +0.130   [+0.073, +0.206]      19/1      3.8e-06  3.1e-05    4e-05
+  v2 Detic + memory                      0.927   -0.028   [-0.049, -0.010]       3/17      0.0014     0.01   0.0026
+  v2 Detic                               0.918   -0.019   [-0.039, +0.000]       4/16       0.021     0.13    0.012
+  v2 DeepLabV3+ + memory                 0.866   +0.033   [-0.002, +0.089]      10/10        0.76        1        1
+
+  LIMU: v2 Detic + memory vs each competitor (difference = v2 Detic + memory - competitor, per-frame F, mean over sequences)
+  competitor                            theirs     diff   95% CI (block bootstrap)   W/L   per-sequence diff [95% CI]
+  Arbiter (DeepLab)                      0.767   +0.022   [-0.025, +0.047]      2/1   Camer +0.055 [+0.028,+0.083]  Inter +0.030 [+0.011,+0.050]  Light -0.017 [-0.158,+0.048]
+  Arbiter (PSPNet)                       0.754   +0.036   [+0.020, +0.054]      3/0   Camer +0.040 [+0.016,+0.064]  Inter +0.042 [+0.022,+0.066]  Light +0.025 [-0.006,+0.071]
+  ZBS                                    0.777   +0.012   [-0.060, +0.056]      2/1   Camer +0.070 [+0.045,+0.100]  Inter +0.033 [+0.016,+0.053]  Light -0.066 [-0.279,+0.059]
+  Detic alone                            0.645   +0.145   [+0.061, +0.200]      3/0   Camer +0.143 [+0.115,+0.178]  Inter +0.180 [+0.151,+0.203]  Light +0.112 [-0.142,+0.276]
+  CPB                                    0.647   +0.143   [+0.114, +0.169]      3/0   Camer +0.204 [+0.160,+0.246]  Inter +0.076 [+0.044,+0.110]  Light +0.148 [+0.088,+0.194]
+  v2 Detic                               0.775   +0.014   [+0.003, +0.025]      2/1   Camer +0.031 [+0.014,+0.050]  Inter +0.030 [+0.023,+0.038]  Light -0.018 [-0.046,+0.008]
+  v2 DeepLabV3+ + memory                 0.774   +0.015   [-0.014, +0.031]      3/0   Camer +0.028 [+0.010,+0.045]  Inter +0.007 [-0.011,+0.024]  Light +0.011 [-0.073,+0.050]
+  v2 PSPNet + memory                     0.783   +0.006   [-0.039, +0.030]      2/1   Camer +0.020 [+0.004,+0.037]  Inter +0.011 [-0.009,+0.033]  Light -0.012 [-0.149,+0.055]
+
+  LIMU: v2 Detic vs each competitor (difference = v2 Detic - competitor, per-frame F, mean over sequences)
+  competitor                            theirs     diff   95% CI (block bootstrap)   W/L   per-sequence diff [95% CI]
+  Arbiter (DeepLab)                      0.767   +0.008   [-0.035, +0.028]      2/1   Camer +0.024 [+0.006,+0.039]  Inter -0.000 [-0.023,+0.022]  Light +0.001 [-0.119,+0.054]
+  Arbiter (PSPNet)                       0.754   +0.021   [+0.010, +0.034]      3/0   Camer +0.009 [-0.007,+0.023]  Inter +0.012 [-0.011,+0.037]  Light +0.043 [+0.025,+0.068]
+  ZBS                                    0.777   -0.002   [-0.070, +0.035]      2/1   Camer +0.040 [+0.006,+0.075]  Inter +0.002 [-0.015,+0.020]  Light -0.048 [-0.245,+0.056]
+  Detic alone                            0.645   +0.131   [+0.054, +0.179]      3/0   Camer +0.112 [+0.086,+0.144]  Inter +0.150 [+0.125,+0.170]  Light +0.131 [-0.104,+0.268]
+  CPB                                    0.647   +0.128   [+0.102, +0.156]      3/0   Camer +0.174 [+0.137,+0.208]  Inter +0.045 [+0.009,+0.081]  Light +0.166 [+0.110,+0.226]
+  v2 Detic + memory                      0.790   -0.014   [-0.025, -0.003]      1/2   Camer -0.031 [-0.050,-0.014]  Inter -0.030 [-0.038,-0.023]  Light +0.018 [-0.008,+0.046]
+  v2 DeepLabV3+ + memory                 0.774   +0.001   [-0.023, +0.016]      1/2   Camer -0.002 [-0.019,+0.010]  Inter -0.024 [-0.045,-0.003]  Light +0.029 [-0.037,+0.068]
+  v2 PSPNet + memory                     0.783   -0.008   [-0.048, +0.012]      1/2   Camer -0.010 [-0.025,+0.003]  Inter -0.019 [-0.043,+0.005]  Light +0.006 [-0.107,+0.059]
+
+  LIMU: v2 DeepLabV3+ + memory vs each competitor (difference = v2 DeepLabV3+ + memory - competitor, per-frame F, mean over sequences)
+  competitor                            theirs     diff   95% CI (block bootstrap)   W/L   per-sequence diff [95% CI]
+  Arbiter (DeepLab)                      0.767   +0.007   [-0.013, +0.018]      2/1   Camer +0.026 [+0.014,+0.042]  Inter +0.023 [+0.017,+0.031]  Light -0.029 [-0.086,+0.001]
+  Arbiter (PSPNet)                       0.754   +0.020   [+0.006, +0.043]      3/0   Camer +0.011 [+0.001,+0.025]  Inter +0.036 [+0.025,+0.048]  Light +0.013 [-0.028,+0.078]
+  ZBS                                    0.777   -0.003   [-0.054, +0.033]      2/1   Camer +0.042 [+0.008,+0.080]  Inter +0.026 [-0.004,+0.057]  Light -0.077 [-0.215,+0.014]
+  Detic alone                            0.645   +0.130   [+0.071, +0.177]      3/0   Camer +0.115 [+0.090,+0.145]  Inter +0.174 [+0.134,+0.208]  Light +0.101 [-0.075,+0.229]
+  CPB                                    0.647   +0.127   [+0.110, +0.151]      3/0   Camer +0.176 [+0.145,+0.208]  Inter +0.069 [+0.047,+0.095]  Light +0.136 [+0.099,+0.198]
+  v2 Detic + memory                      0.790   -0.015   [-0.031, +0.014]      0/3   Camer -0.028 [-0.045,-0.010]  Inter -0.007 [-0.024,+0.011]  Light -0.011 [-0.050,+0.073]
+  v2 Detic                               0.775   -0.001   [-0.016, +0.023]      2/1   Camer +0.002 [-0.010,+0.019]  Inter +0.024 [+0.003,+0.045]  Light -0.029 [-0.068,+0.037]
+  v2 PSPNet + memory                     0.783   -0.009   [-0.027, +0.003]      1/2   Camer -0.008 [-0.017,+0.003]  Inter +0.005 [-0.001,+0.011]  Light -0.024 [-0.077,+0.012]
+
+  LIMU: v2 PSPNet + memory vs each competitor (difference = v2 PSPNet + memory - competitor, per-frame F, mean over sequences)
+  competitor                            theirs     diff   95% CI (block bootstrap)   W/L   per-sequence diff [95% CI]
+  Arbiter (DeepLab)                      0.767   +0.016   [+0.008, +0.024]      2/1   Camer +0.035 [+0.017,+0.053]  Inter +0.019 [+0.011,+0.026]  Light -0.005 [-0.017,+0.007]
+  Arbiter (PSPNet)                       0.754   +0.029   [+0.014, +0.066]      3/0   Camer +0.020 [+0.008,+0.031]  Inter +0.031 [+0.024,+0.039]  Light +0.037 [-0.006,+0.147]
+  ZBS                                    0.777   +0.006   [-0.026, +0.033]      2/1   Camer +0.050 [+0.020,+0.084]  Inter +0.022 [-0.011,+0.055]  Light -0.054 [-0.139,+0.006]
+  Detic alone                            0.645   +0.139   [+0.095, +0.176]      3/0   Camer +0.123 [+0.103,+0.148]  Inter +0.169 [+0.128,+0.203]  Light +0.125 [-0.006,+0.224]
+  CPB                                    0.647   +0.136   [+0.112, +0.173]      3/0   Camer +0.184 [+0.151,+0.216]  Inter +0.065 [+0.042,+0.089]  Light +0.160 [+0.104,+0.268]
+  v2 Detic + memory                      0.790   -0.006   [-0.030, +0.039]      1/2   Camer -0.020 [-0.037,-0.004]  Inter -0.011 [-0.033,+0.009]  Light +0.012 [-0.055,+0.149]
+  v2 Detic                               0.775   +0.008   [-0.012, +0.048]      2/1   Camer +0.010 [-0.003,+0.025]  Inter +0.019 [-0.005,+0.043]  Light -0.006 [-0.059,+0.107]
+  v2 DeepLabV3+ + memory                 0.774   +0.009   [-0.003, +0.027]      2/1   Camer +0.008 [-0.003,+0.017]  Inter -0.005 [-0.011,+0.001]  Light +0.024 [-0.012,+0.077]
+
