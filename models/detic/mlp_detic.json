@@ -1,0 +1,50 @@
+{
+ "hidden": [
+  64,
+  64
+ ],
+ "best_epoch": 1,
+ "version": "arb2",
+ "settings": {
+  "lr": 0.002,
+  "batch": 4096,
+  "wd": 1e-05,
+  "epochs": 30,
+  "patience": 4,
+  "cap": 40000
+ },
+ "features": [
+  "cpb_says_fg",
+  "cpb_score",
+  "supp_norm",
+  "chan_votes",
+  "resid_z",
+  "rpb",
+  "spb",
+  "spq",
+  "guid_prob",
+  "guid_prob_loc",
+  "guid_bdist",
+  "guid_blob",
+  "cpb_occ",
+  "guid_occ",
+  "disagree_occ",
+  "cpb_blob",
+  "frame_cpb_frac",
+  "frame_guid_frac",
+  "frame_dis_frac",
+  "frame_iou",
+  "frame_luma",
+  "frame_dluma",
+  "motion",
+  "cpb_prev_occ",
+  "guid_prev"
+ ],
+ "threshold": 0.9,
+ "seed": 101,
+ "val_F": 0.8944647373647475,
+ "val_F_mean": 0.8814579851418894,
+ "val_F_sd": 0.01182076784663634,
+ "val_thesis": 0.8963395702675543,
+ "trained_on": "train videos only"
+}

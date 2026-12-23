@@ -1,0 +1,138 @@
+{
+ "features": [
+  "cpb_says_fg",
+  "cpb_score",
+  "supp_norm",
+  "chan_votes",
+  "resid_z",
+  "rpb",
+  "spb",
+  "spq",
+  "guid_prob",
+  "guid_prob_loc",
+  "guid_bdist",
+  "guid_blob",
+  "cpb_occ",
+  "guid_occ",
+  "disagree_occ",
+  "cpb_blob",
+  "frame_cpb_frac",
+  "frame_guid_frac",
+  "frame_dis_frac",
+  "frame_iou",
+  "frame_luma",
+  "frame_dluma",
+  "motion",
+  "cpb_prev_occ",
+  "guid_prev",
+  "mem_prob",
+  "mem_freq",
+  "mem_dprob"
+ ],
+ "hidden": [
+  64,
+  64
+ ],
+ "threshold": 0.65,
+ "best_epoch": 7,
+ "seed": 102,
+ "val_F": 0.7961454281034419,
+ "val_F_mean": 0.7823666435758394,
+ "val_F_sd": 0.012933265683094204,
+ "val_thesis": 0.8086682974495962,
+ "split": {
+  "seed": 2026,
+  "rule": "1 validation video per category (PTZ excluded), rest training",
+  "val": [
+   "badWeather__skating",
+   "baseline__office",
+   "cameraJitter__sidewalk",
+   "dynamicBackground__boats",
+   "intermittentObjectMotion__winterDriveway",
+   "lowFramerate__tramCrossroad_1fps",
+   "nightVideos__winterStreet",
+   "shadow__cubicle",
+   "thermal__park",
+   "turbulence__turbulence3"
+  ],
+  "train": [
+   "badWeather__blizzard",
+   "badWeather__snowFall",
+   "badWeather__wetSnow",
+   "baseline__PETS2006",
+   "baseline__highway",
+   "baseline__pedestrians",
+   "cameraJitter__badminton",
+   "cameraJitter__boulevard",
+   "cameraJitter__traffic",
+   "dynamicBackground__canoe",
+   "dynamicBackground__fall",
+   "dynamicBackground__fountain01",
+   "dynamicBackground__fountain02",
+   "dynamicBackground__overpass",
+   "intermittentObjectMotion__abandonedBox",
+   "intermittentObjectMotion__parking",
+   "intermittentObjectMotion__sofa",
+   "intermittentObjectMotion__streetLight",
+   "intermittentObjectMotion__tramstop",
+   "lowFramerate__port_0_17fps",
+   "lowFramerate__tunnelExit_0_35fps",
+   "lowFramerate__turnpike_0_5fps",
+   "nightVideos__bridgeEntry",
+   "nightVideos__busyBoulvard",
+   "nightVideos__fluidHighway",
+   "nightVideos__streetCornerAtNight",
+   "nightVideos__tramStation",
+   "shadow__backdoor",
+   "shadow__bungalows",
+   "shadow__busStation",
+   "shadow__copyMachine",
+   "shadow__peopleInShade",
+   "thermal__corridor",
+   "thermal__diningRoom",
+   "thermal__lakeSide",
+   "thermal__library",
+   "turbulence__turbulence0",
+   "turbulence__turbulence1",
+   "turbulence__turbulence2"
+  ],
+  "created": "2026-11-16 21:58:57"
+ },
+ "settings": {
+  "lr": 0.002,
+  "batch": 4096,
+  "wd": 1e-05,
+  "epochs": 30,
+  "patience": 4,
+  "cap": 40000
+ },
+ "baselines": {
+  "cpb": {
+   "F": 0.6231867237932333,
+   "thesis": 0.6628655764843724,
+   "meanF": 0.6351253684734595
+  },
+  "guidance": {
+   "F": 0.5287372390439486,
+   "thesis": 0.5523577666120316,
+   "meanF": 0.5197809710109642
+  },
+  "framework": {
+   "F": 0.6123373535678209,
+   "thesis": 0.6329553513551385,
+   "meanF": 0.6132730685739358
+  },
+  "framework_blk": {
+   "F": 0.5257300786310365,
+   "thesis": 0.5498969950178695,
+   "meanF": 0.5202125489901546
+  },
+  "oracle": {
+   "F": 0.8908017043443168,
+   "thesis": 0.8913367234031359,
+   "meanF": 0.8799722104965395
+  }
+ },
+ "version": "arb2",
+ "trained_on": "train videos only"
+}
